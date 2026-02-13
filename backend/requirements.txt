@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+python-multipart
+bcrypt
+pyjwt
+Pillow>=10.2.0
+opencv-python-headless
+numpy
+requests
+httpx
+aiofiles

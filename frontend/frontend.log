@@ -1,0 +1,95 @@
+
+> pmfby-frontend@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 161 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
+2:01:56 PM [vite] hmr update /src/pages/KeralaStats.jsx
+2:02:57 PM [vite] hmr update /src/pages/AdminDashboard.jsx
+2:10:25 PM [vite] hmr update /src/pages/KeralaStats.jsx
+2:12:01 PM [vite] hmr update /src/pages/Upload.jsx
+2:12:42 PM [vite] hmr update /src/pages/Claims.jsx
+2:13:48 PM [vite] hmr update /src/pages/KeralaStats.jsx
+2:15:18 PM [vite] hmr update /src/pages/AdminDashboard.jsx
+2:15:32 PM [vite] hmr update /src/components/Navbar.jsx
+2:15:53 PM [vite] hmr update /src/App.jsx
+2:26:53 PM [vite] hmr update /src/pages/Upload.jsx, /src/pages/Login.jsx, /src/pages/Home.jsx, /src/pages/Claims.jsx, /src/pages/AdminDashboard.jsx, /src/pages/KeralaStats.jsx
+2:27:03 PM [vite] hmr update /src/pages/Upload.jsx, /src/pages/Login.jsx, /src/pages/Home.jsx, /src/pages/Claims.jsx, /src/pages/AdminDashboard.jsx, /src/pages/KeralaStats.jsx
+2:30:48 PM [vite] hmr update /src/pages/Upload.jsx, /src/pages/Login.jsx, /src/pages/Home.jsx, /src/pages/Claims.jsx, /src/pages/AdminDashboard.jsx, /src/pages/KeralaStats.jsx
+2:31:18 PM [vite] hmr update /src/pages/Upload.jsx
+2:32:13 PM [vite] hmr update /src/pages/Upload.jsx
+2:32:54 PM [vite] hmr update /src/pages/Upload.jsx
+2:36:18 PM [vite] hmr update /src/pages/AdminDashboard.jsx
+2:40:25 PM [vite] hmr update /src/pages/AdminDashboard.jsx
+2:40:35 PM [vite] hmr update /src/pages/AdminDashboard.jsx
+2:41:06 PM [vite] hmr update /src/pages/AdminDashboard.jsx
+4:06:12 PM [vite] hmr update /src/index.css
+4:06:34 PM [vite] hmr update /src/pages/Upload.jsx, /src/pages/Login.jsx, /src/pages/Home.jsx, /src/pages/Claims.jsx, /src/pages/AdminDashboard.jsx, /src/pages/KeralaStats.jsx
+4:07:15 PM [vite] hmr update /src/pages/AdminDashboard.jsx
+4:07:35 PM [vite] hmr update /src/App.jsx
+4:07:35 PM [vite] Internal server error: Failed to resolve import "./pages/Lands" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/aromalkm/Desktop/lakshmi project/frontend/src/App.jsx:13:18
+  25 |  import AdminDashboard from "./pages/AdminDashboard";
+  26 |  import KeralaStats from "./pages/KeralaStats";
+  27 |  import Lands from "./pages/Lands";
+     |                     ^
+  28 |  import Navbar from "./components/Navbar";
+  29 |  export default function App() {
+      at TransformPluginContext._formatError (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 12)
+      at async TransformPluginContext.transform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+4:07:35 PM [vite] Internal server error: Failed to resolve import "./pages/Lands" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/aromalkm/Desktop/lakshmi project/frontend/src/App.jsx:13:18
+  25 |  import AdminDashboard from "./pages/AdminDashboard";
+  26 |  import KeralaStats from "./pages/KeralaStats";
+  27 |  import Lands from "./pages/Lands";
+     |                     ^
+  28 |  import Navbar from "./components/Navbar";
+  29 |  export default function App() {
+      at TransformPluginContext._formatError (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 12)
+      at async TransformPluginContext.transform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+4:07:35 PM [vite] Internal server error: Failed to resolve import "./pages/Lands" from "src/App.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/aromalkm/Desktop/lakshmi project/frontend/src/App.jsx:13:18
+  25 |  import AdminDashboard from "./pages/AdminDashboard";
+  26 |  import KeralaStats from "./pages/KeralaStats";
+  27 |  import Lands from "./pages/Lands";
+     |                     ^
+  28 |  import Navbar from "./components/Navbar";
+  29 |  export default function App() {
+      at TransformPluginContext._formatError (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49258:41)
+      at TransformPluginContext.error (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49253:16)
+      at normalizeUrl (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64307:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64439:39
+      at async Promise.all (index 12)
+      at async TransformPluginContext.transform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:64366:7)
+      at async PluginContainer.transform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///Users/aromalkm/Desktop/lakshmi%20project/frontend/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+4:07:50 PM [vite] page reload src/pages/Lands.jsx
+4:08:39 PM [vite] hmr update /src/pages/Upload.jsx
+4:09:09 PM [vite] hmr update /src/pages/Home.jsx
+4:09:41 PM [vite] hmr update /src/pages/Claims.jsx
+4:10:02 PM [vite] hmr update /src/components/Navbar.jsx
+4:10:45 PM [vite] hmr update /src/pages/Login.jsx
